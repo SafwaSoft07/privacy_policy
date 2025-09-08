@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width,initial-scale=1" />
-  <title>سياسة الخصوصية — تطبيقات Safwat Ahmed</title>
-  <meta name="description" content="سياسة الخصوصية لتطبيقات Safwat Ahmed" />
+  <title>سياسة الخصوصية — Privacy Policy | تطبيقات Safwat Ahmed</title>
+  <meta name="description" content="سياسة الخصوصية ثنائية اللغة (العربية والإنجليزية) لتطبيقات Safwat Ahmed، متوافقة مع سياسة بيانات مستخدمي Google Play." />
   <style>
     :root{
       --bg:#0b1020;
@@ -14,103 +14,323 @@
       --accent:#5dd3ff;
       --accent-2:#6cffb3;
       --border:#25304f;
+      --warn:#ffcf66;
+      --ok:#6cffb3;
     }
-    body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,"Noto Naskh Arabic UI",Tahoma,Arial,sans-serif;background:linear-gradient(180deg,var(--bg),#0f1633 60%, #0b1020 100%);color:var(--text);line-height:1.7}
-    .container{max-width:1000px;margin:auto;padding:32px 20px}
+    *{box-sizing:border-box}
+    body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,"Noto Naskh Arabic UI","Noto Sans Arabic",Tahoma,Arial,sans-serif;background:linear-gradient(180deg,var(--bg),#0f1633 60%, #0b1020 100%);color:var(--text);line-height:1.75}
+    .container{max-width:1100px;margin:auto;padding:32px 20px}
     h1,h2,h3{margin-top:0}
+    h1{font-size:clamp(24px,3.5vw,38px)}
+    h2{font-size:clamp(18px,2.3vw,26px)}
+    h3{font-size:clamp(16px,2vw,22px)}
+    p,li{font-size:clamp(14px,1.35vw,18px)}
     a{color:var(--accent)}
-    section{background:rgba(255,255,255,.02);border:1px solid var(--border);border-radius:20px;padding:20px;margin:16px 0}
+    .card{background:rgba(255,255,255,.03);border:1px solid var(--border);border-radius:20px;padding:20px;margin:16px 0}
     .muted{color:var(--muted)}
     .footer{margin-top:36px;font-size:14px;color:var(--muted)}
+    .grid{display:grid;gap:16px}
+    .grid.cols-2{grid-template-columns:1fr}
+    @media(min-width:900px){.grid.cols-2{grid-template-columns:1fr 1fr}}
+    .bar{display:flex;gap:10px;flex-wrap:wrap;align-items:center;justify-content:space-between;margin-bottom:14px}
+    .badge{display:inline-flex;align-items:center;gap:8px;border:1px solid var(--border);border-radius:999px;padding:8px 12px;background:rgba(255,255,255,.04)}
+    .btn{border:1px solid var(--border);background:linear-gradient(180deg,#18213b,#121a2e);color:var(--text);padding:10px 14px;border-radius:12px;cursor:pointer}
+    .btn[aria-pressed="true"]{outline:2px solid var(--accent)}
+    .table{width:100%;border-collapse:collapse;border-radius:14px;overflow:hidden}
+    .table th,.table td{border:1px solid var(--border);padding:10px;vertical-align:top}
+    .table th{background:rgba(255,255,255,.04);text-align:start}
+    .i18n-en{display:none}
+    html[lang="en"][dir="ltr"] .i18n-en{display:block}
+    html[lang="en"][dir="ltr"] .i18n-ar{display:none}
+    .lang-switch{display:flex;gap:8px}
+    .kbd{font:12px/1.2 ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace;border:1px solid var(--border);padding:2px 6px;border-radius:6px;background:rgba(255,255,255,.06)}
+    .note{background:rgba(255,255,255,.05);border-left:3px solid var(--accent);padding:12px 14px;border-radius:12px}
   </style>
 </head>
 <body>
   <main class="container">
-    <h1>سياسة الخصوصية — تطبيقات Safwat Ahmed</h1>
-    <p class="muted">آخر تحديث: <time>2025-08-28</time></p>
+    <div class="bar">
+      <h1>سياسة الخصوصية — Privacy Policy</h1>
+      <div class="lang-switch" role="group" aria-label="Language switcher">
+        <button class="btn" id="toAr" aria-pressed="true">العربية</button>
+        <button class="btn" id="toEn" aria-pressed="false">English</button>
+      </div>
+    </div>
+    <p class="muted">آخر تحديث / Last updated: <time datetime="2025-09-08">2025-09-08</time></p>
 
-    <section>
-      <h3>1) نظرة عامة</h3>
-      <p>تصف هذه السياسة كيفية قيام <strong>Safwat Ahmed</strong> بجمع ومعالجة ومشاركة المعلومات المتعلقة بمستخدمي تطبيقاتنا. باستخدامك أي تطبيق من تطويرنا، فإنك توافق على الممارسات الموضّحة هنا.</p>
+    <!-- Arabic -->
+    <section class="i18n-ar" aria-label="Arabic version">
+      <div class="card">
+        <h2>المقدمة</h2>
+        <p>توضح هذه السياسة كيفية قيام <strong>Safwat Ahmed</strong> بجمع بيانات المستخدمين ومعالجتها ومشاركتها عبر تطبيقاتنا، بما يتوافق مع <strong>سياسة بيانات المستخدم في Google Play</strong> والقوانين المعمول بها (مثل GDPR وCCPA/CPRA). باستخدامك أيًا من تطبيقاتنا، فإنك توافق على الممارسات الموضحة هنا.</p>
+      </div>
+
+      <div class="grid cols-2">
+        <div class="card">
+          <h3>ملخص سريع (وفق Google Play)</h3>
+          <ul>
+            <li><strong>نقوم بجمع:</strong> معرّفات الأجهزة (Advertising ID, Android ID)، بيانات الاستخدام، سجلات الأعطال/التشخيصات، بيانات الموقع (اختياري)، مشتريات داخل التطبيق، ومحتوى يرفعه المستخدم (إن وُجد).</li>
+            <li><strong>نشارك مع:</strong> مزودي الخدمة/المعالِجين مثل <em>Firebase Analytics</em> و<em>Firebase Crashlytics</em> و<em>Google AdMob</em> و<em>Google Play Billing</em> و<em>Google Play Services</em> و(اختياريًا) <em>خرائط Google</em>.</li>
+            <li><strong>الاستخدامات:</strong> وظائف التطبيق، التحليلات، تحسين الأداء، منع الاحتيال/الأمان، الإعلانات (مخصصة أو غير مخصصة)، التواصل الضروري.</li>
+            <li><strong>الأمان والاحتفاظ:</strong> تشفير أثناء النقل، احتفاظ محدود حسب الغرض، وضوابط وصول.</li>
+            <li><strong>حقوقك:</strong> الوصول، التصحيح، الحذف، الاعتراض/إلغاء الموافقة، إيقاف الإعلانات المخصصة.</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>مصفوفة الإفصاح (Data Safety)</h3>
+          <table class="table" aria-describedby="data-safety-ar">
+            <thead><tr><th>الفئة</th><th>مجمّعة</th><th>مرتبطة بالمستخدم</th><th>مشاركة مع طرف ثالث</th><th>الأغراض</th></tr></thead>
+            <tbody>
+              <tr><td>معرّفات الأجهزة (AAID/Android ID)</td><td>نعم</td><td>نعم</td><td>نعم</td><td>التحليلات، الإعلانات، وظائف التطبيق، الأمان</td></tr>
+              <tr><td>نشاط التطبيق/الاستخدام</td><td>نعم</td><td>لا (بشكل مجمّع عادة)</td><td>نعم (Firebase)</td><td>التحليلات، تحسين الأداء</td></tr>
+              <tr><td>سجلات الأعطال/التشخيصات</td><td>نعم</td><td>لا</td><td>نعم (Crashlytics)</td><td>تصحيح الأخطاء، استقرار التطبيق</td></tr>
+              <tr><td>الموقع (تقريبي/دقيق — بحسب الميزة)</td><td>اختياري</td><td>قد يكون نعم</td><td>بحسب الميزة/الـSDK</td><td>ميزات قائمة على الموقع</td></tr>
+              <tr><td>مشتريات داخل التطبيق</td><td>نعم</td><td>نعم</td><td>نعم (Play Billing)</td><td>الفوترة والتحقق</td></tr>
+              <tr><td>محتوى المستخدم (صور/ملفات)</td><td>اختياري</td><td>نعم</td><td>بحسب الخدمة المستخدمة للتخزين</td><td>تقديم الخدمة</td></tr>
+            </tbody>
+          </table>
+          <p id="data-safety-ar" class="muted">هذه المصفوفة إرشادية ويجب أن تعكس إعدادات التطبيق الفعلية.</p>
+        </div>
+      </div>
+
+      <div class="card">
+        <h3>الأطراف الثالثة وملفات SDK</h3>
+        <ul>
+          <li>Google Firebase Analytics (التحليلات)</li>
+          <li>Firebase Crashlytics (الأعطال/التشخيص)</li>
+          <li>Google AdMob (الإعلانات)</li>
+          <li>Google Play Billing (الفوترة داخل التطبيق)</li>
+          <li>Google Play Services (خدمات الأجهزة/المعرفات)</li>
+          <li>خرائط Google (إن تم تفعيل ميزات خرائط/مكان)</li>
+        </ul>
+        <p class="note">قد تختلف القائمة وفق إصدار التطبيق. أي إضافة أو إزالة لملفات SDK سيتم تحديثها في هذه السياسة وعبر نموذج Data Safety في Google Play.</p>
+      </div>
+
+      <div class="card">
+        <h3>أغراض المعالجة القانونية</h3>
+        <ul>
+          <li>تشغيل ميزات التطبيق وتقديم الخدمة.</li>
+          <li>التحليلات وتحسين الأداء وتجربة المستخدم.</li>
+          <li>الأمان ومنع الاحتيال وإساءة الاستخدام.</li>
+          <li>الإعلانات (مخصصة أو غير مخصصة) عند الاقتضاء.</li>
+          <li>الامتثال للالتزامات القانونية والتنظيمية.</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h3>الأسس القانونية (GDPR)</h3>
+        <ul>
+          <li>الموافقة (Consent) — مثل الإعلانات المخصصة أو بيانات الموقع الاختيارية.</li>
+          <li>تنفيذ عقد — لتقديم الوظائف الأساسية للتطبيق.</li>
+          <li>التزامات قانونية — الاحتفاظ بسجلات الفوترة.</li>
+          <li>المصلحة المشروعة — قياس الأداء والأمان، مع احترام حقوقك.</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h3>الاحتفاظ بالبيانات</h3>
+        <ul>
+          <li>معرّفات الأجهزة/التحليلات: حتى <strong>24 شهرًا</strong> أو حسب إعدادات المزود.</li>
+          <li>سجلات الأعطال/التشخيص: حتى <strong>24 شهرًا</strong>.</li>
+          <li>مشتريات داخل التطبيق: وفق متطلبات القانون والضرائب.</li>
+          <li>بيانات الموقع: <em>لا تُخزّن</em> إلا إذا كانت لازمة لميزة مفعلة، وبحد أدنى من المدة.</li>
+          <li>محتوى المستخدم: حتى يحذف المستخدم المحتوى أو يطلب الحذف.</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h3>الأمان</h3>
+        <ul>
+          <li>نستخدم التشفير أثناء النقل (HTTPS) وحدود وصول مبنية على الحاجة.</li>
+          <li>نراجع تكوينات SDK بانتظام ونحدّثها لسد الثغرات.</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h3>اختياراتك وحقوقك</h3>
+        <ul>
+          <li>طلب الوصول/التصحيح/الحذف عبر البريد: <a href="mailto:privacy@safwatahmed.com">privacy@safwatahmed.com</a>.</li>
+          <li>إلغاء الإعلانات المخصصة على جهاز Android: الإعدادات ← Google ← الإعلانات (أو "حذف/إعادة ضبط معرّف الإعلانات").</li>
+          <li>إدارة تفضيلات الإعلانات من Google: <a href="https://adssettings.google.com" target="_blank" rel="noopener">adssettings.google.com</a>.</li>
+          <li>إدارة الأذونات من إعدادات الجهاز (قد يؤثر على بعض الميزات).</li>
+        </ul>
+        <p class="note"><strong>لا نبيع</strong> بياناتك الشخصية. قد ننخرط في "مشاركة" معرفات لأغراض الإعلانات المخصصة كما يعرّفها قانون كاليفورنيا (CPRA)، ويمكنك إيقافها بالطرق المذكورة أعلاه.</p>
+      </div>
+
+      <div class="card">
+        <h3>الأطفال</h3>
+        <p>لا تستهدف تطبيقاتنا الأطفال دون <strong>13</strong> عامًا عمدًا (وقد يكون الحد أعلى وفق القانون المحلي مثل 16 داخل الاتحاد الأوروبي). إذا اكتشفت أننا جمعنا بيانات تخص طفلًا، يُرجى التواصل لحذفها فورًا.</p>
+      </div>
+
+      <div class="card">
+        <h3>مشاركة البيانات</h3>
+        <p>نشارك البيانات فقط مع مزودي خدمة يعملون كمعالِجين بالنيابة عنا لتقديم الوظائف المذكورة. لا نشارك بياناتك إلا للضرورات التشغيلية أو القانونية أو عند الموافقة.</p>
+      </div>
+
+      <div class="card">
+        <h3>التغييرات على هذه السياسة</h3>
+        <p>قد نحدّث هذه السياسة من وقت لآخر. سيعكس تاريخ "آخر تحديث" أعلاه النسخة السارية. استمرارك في استخدام التطبيقات بعد التعديلات يعني موافقتك على السياسة المحدّثة.</p>
+      </div>
+
+      <div class="card">
+        <h3>التواصل</h3>
+        <p>المسؤول: <strong>Safwat Ahmed</strong><br>
+           البريد الإلكتروني: <a href="mailto:safwatsoft07@gmail.com">privacy@safwatahmed.com</a><br>
+           الموقع: <a href="https://safwasoft07.github.io/safwatahmed/" target="_blank" rel="noopener">https://safwatahmed.com</a></p>
+      </div>
     </section>
 
-    <section>
-      <h3>2) البيانات التي قد نجمعها</h3>
-      <ul>
-        <li>بيانات أساسية مثل البريد الإلكتروني أو الاسم إذا قمت بتقديمها طوعًا.</li>
-        <li>بيانات تقنية: نوع الجهاز، نظام التشغيل، اللغة.</li>
-        <li>معرّفات إعلانات أو أجهزة لأغراض التحليل والإعلانات.</li>
-        <li>بيانات الموقع (إذا كان التطبيق يتطلب خدمات تعتمد على الموقع).</li>
-        <li>ملفات أو صور أو محتوى يرفعه المستخدم داخل التطبيق.</li>
-      </ul>
-    </section>
+    <!-- English -->
+    <section class="i18n-en" aria-label="English version">
+      <div class="card">
+        <h2>Introduction</h2>
+        <p>This Privacy Policy explains how <strong>Safwat Ahmed</strong> collects, processes, and shares user data across our apps in line with the <strong>Google Play User Data policy</strong> and applicable laws (including GDPR and CCPA/CPRA). By using any of our apps, you agree to these practices.</p>
+      </div>
 
-    <section>
-      <h3>3) كيف نستخدم البيانات</h3>
-      <ul>
-        <li>تشغيل ميزات التطبيق وتقديم الخدمة.</li>
-        <li>تحليل الأداء وإصلاح الأعطال.</li>
-        <li>إرسال تحديثات أو إشعارات مهمة.</li>
-        <li>عرض إعلانات (مخصّصة أو غير مخصّصة).</li>
-        <li>الامتثال لمتطلبات قانونية أو تنظيمية.</li>
-      </ul>
-    </section>
+      <div class="grid cols-2">
+        <div class="card">
+          <h3>Quick Summary (per Google Play)</h3>
+          <ul>
+            <li><strong>We collect:</strong> device identifiers (Advertising ID, Android ID), app usage, crash/diagnostics, location data (optional), in‑app purchases, and user‑generated content (if any).</li>
+            <li><strong>We share with:</strong> processors/service providers such as <em>Firebase Analytics</em>, <em>Firebase Crashlytics</em>, <em>Google AdMob</em>, <em>Google Play Billing</em>, <em>Google Play Services</em>, and (optionally) <em>Google Maps</em>.</li>
+            <li><strong>Purposes:</strong> app functionality, analytics, performance improvement, fraud prevention/security, advertising (personalized or non‑personalized), essential communications.</li>
+            <li><strong>Security & retention:</strong> encryption in transit, purpose‑limited retention, and access controls.</li>
+            <li><strong>Your rights:</strong> access, correction, deletion, objection/withdrawal of consent, turn off personalized ads.</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Disclosure Matrix (Data Safety)</h3>
+          <table class="table" aria-describedby="data-safety-en">
+            <thead><tr><th>Category</th><th>Collected</th><th>Linked to user</th><th>Shared with third parties</th><th>Purposes</th></tr></thead>
+            <tbody>
+              <tr><td>Device IDs (AAID/Android ID)</td><td>Yes</td><td>Yes</td><td>Yes</td><td>Analytics, ads, app functionality, security</td></tr>
+              <tr><td>App activity/usage</td><td>Yes</td><td>No (aggregated by default)</td><td>Yes (Firebase)</td><td>Analytics, performance</td></tr>
+              <tr><td>Crash logs/diagnostics</td><td>Yes</td><td>No</td><td>Yes (Crashlytics)</td><td>Debugging, stability</td></tr>
+              <tr><td>Location (approx./precise, feature‑dependent)</td><td>Optional</td><td>May be</td><td>Depends on feature/SDK</td><td>Location‑based features</td></tr>
+              <tr><td>In‑app purchases</td><td>Yes</td><td>Yes</td><td>Yes (Play Billing)</td><td>Billing, verification</td></tr>
+              <tr><td>User content (photos/files)</td><td>Optional</td><td>Yes</td><td>Depending on storage provider</td><td>Service delivery</td></tr>
+            </tbody>
+          </table>
+          <p id="data-safety-en" class="muted">This matrix is illustrative and must reflect your app’s actual settings.</p>
+        </div>
+      </div>
 
-    <section>
-      <h3>4) مشاركة البيانات</h3>
-      <ul>
-        <li>مع مزوّدي خدمة مثل Firebase أو Google Play Billing أو AdMob.</li>
-        <li>مع جهات قانونية عند الطلب الرسمي أو الامتثال للقوانين.</li>
-        <li>مع أطراف ثالثة عند الاندماج أو الاستحواذ.</li>
-      </ul>
-      <p><strong>هام:</strong> نحن لا نبيع بيانات المستخدمين لأي طرف ثالث.</p>
-    </section>
+      <div class="card">
+        <h3>Third‑Party SDKs / Services</h3>
+        <ul>
+          <li>Google Firebase Analytics</li>
+          <li>Firebase Crashlytics</li>
+          <li>Google AdMob</li>
+          <li>Google Play Billing</li>
+          <li>Google Play Services</li>
+          <li>Google Maps (if map/place features are enabled)</li>
+        </ul>
+        <p class="note">The list may vary by app version. Any additions/removals will be reflected here and in the Google Play Data Safety form.</p>
+      </div>
 
-    <section>
-      <h3>5) الأذونات</h3>
-      <p>قد تطلب تطبيقاتنا أذونات مثل الكاميرا أو الميكروفون أو الموقع فقط عند الحاجة إلى تلك الميزات. يمكن للمستخدم رفض الأذونات من إعدادات الجهاز، لكن بعض الوظائف قد تتعطّل.</p>
-    </section>
+      <div class="card">
+        <h3>Purposes of Processing</h3>
+        <ul>
+          <li>Provide core app functionality and services.</li>
+          <li>Analytics to improve performance and user experience.</li>
+          <li>Security and fraud prevention.</li>
+          <li>Advertising (personalized or non‑personalized) where applicable.</li>
+          <li>Compliance with legal obligations.</li>
+        </ul>
+      </div>
 
-    <section>
-      <h3>6) حقوق المستخدم</h3>
-      <ul>
-        <li>الوصول إلى بياناتك أو طلب حذفها.</li>
-        <li>التحكم في الإعلانات المخصّصة من إعدادات الجهاز.</li>
-        <li>رفض منح أذونات معينة.</li>
-      </ul>
-    </section>
+      <div class="card">
+        <h3>Legal Bases (GDPR)</h3>
+        <ul>
+          <li>Consent — e.g., personalized ads or optional location data.</li>
+          <li>Contract — to deliver core app features.</li>
+          <li>Legal obligation — retention of billing records.</li>
+          <li>Legitimate interests — performance measurement and security, balanced against your rights.</li>
+        </ul>
+      </div>
 
-    <section>
-      <h3>7) الأطفال</h3>
-      <p>لا تستهدف تطبيقاتنا الأطفال دون 13 عامًا عمدًا. نحن لا نجمع بيانات شخصية منهم. إذا اكتشفت أننا جمعنا بيانات تخص طفلًا عن طريق الخطأ، يرجى التواصل معنا لحذفها فورًا.</p>
-    </section>
+      <div class="card">
+        <h3>Data Retention</h3>
+        <ul>
+          <li>Device IDs/analytics: up to <strong>24 months</strong> or provider defaults.</li>
+          <li>Crash/diagnostics: up to <strong>24 months</strong>.</li>
+          <li>In‑app purchases: as required by tax/legal obligations.</li>
+          <li>Location: <em>not stored</em> unless necessary for an enabled feature, and minimized.</li>
+          <li>User content: until removed by the user or upon deletion request.</li>
+        </ul>
+      </div>
 
-    <section>
-      <h3>8) الامتثال للائحة GDPR</h3>
-      <p>إذا كنت مقيمًا في الاتحاد الأوروبي، فإن جمع ومعالجة بياناتك يتم بناءً على أحد الأسس القانونية التالية: (أ) موافقتك، (ب) تنفيذ عقد معك، (ج) الامتثال لالتزام قانوني، (د) مصالحنا المشروعة. لديك الحق في سحب موافقتك أو الاعتراض على المعالجة أو طلب نقل بياناتك.</p>
-    </section>
+      <div class="card">
+        <h3>Security</h3>
+        <ul>
+          <li>Encryption in transit (HTTPS) and need‑to‑know access controls.</li>
+          <li>Regular SDK configuration reviews and updates to address vulnerabilities.</li>
+        </ul>
+      </div>
 
-    <section>
-      <h3>9) الامتثال لقانون CCPA</h3>
-      <p>إذا كنت مقيمًا في ولاية كاليفورنيا، فلديك الحق في معرفة الفئات المحددة من البيانات التي نجمعها، وطلب الوصول إليها أو حذفها. نحن لا نبيع بياناتك الشخصية.</p>
-    </section>
+      <div class="card">
+        <h3>Your Choices & Rights</h3>
+        <ul>
+          <li>Request access/correction/deletion: <a href="mailto:safwatsoft07@gmail.com">privacy@safwatahmed.com</a>.</li>
+          <li>Turn off personalized ads on Android: Settings → Google → Ads (or "Delete/Reset advertising ID").</li>
+          <li>Manage Google ad preferences: <a href="https://adssettings.google.com" target="_blank" rel="noopener">adssettings.google.com</a>.</li>
+          <li>Manage permissions in device settings (may impact features).</li>
+        </ul>
+        <p class="note"><strong>We do not sell</strong> your personal data. We may "share" identifiers for personalized advertising as defined by CPRA; you can opt out using the controls above.</p>
+      </div>
 
-    <section>
-      <h3>10) التغييرات</h3>
-      <p>قد نقوم بتحديث هذه السياسة من وقت لآخر. سيتم نشر تاريخ آخر تحديث في أعلى الصفحة. استمرارك في استخدام التطبيقات بعد التعديلات يُعتبر موافقة على السياسة المحدّثة.</p>
-    </section>
+      <div class="card">
+        <h3>Children</h3>
+        <p>Our apps are not intended for children under <strong>13</strong> (or higher local age such as 16 within the EU). If we learn that we inadvertently collected data from a child, we will delete it promptly upon notice.</p>
+      </div>
 
-    <section>
-      <h3>11) التواصل معنا</h3>
-      <p>المسؤول: <strong>Safwat Ahmed</strong></p>
-      <p>البريد الإلكتروني: <a href="mailto:privacy@safwatahmed.com">privacy@safwatahmed.com</a></p>
-      <p>الموقع: <a href="https://safwatahmed.com" target="_blank">https://safwatahmed.com</a></p>
+      <div class="card">
+        <h3>Data Sharing</h3>
+        <p>We share data only with service providers acting as processors to deliver the purposes above. We disclose data when required by law, to protect our rights, or with your consent.</p>
+      </div>
+
+      <div class="card">
+        <h3>Changes to this Policy</h3>
+        <p>We may update this policy from time to time. The “Last updated” date above indicates the effective version. Continued use of the apps after changes means you accept the updated policy.</p>
+      </div>
+
+      <div class="card">
+        <h3>Contact</h3>
+        <p>Data controller: <strong>Safwat Ahmed</strong><br>
+           Email: <a href="mailto:safwatsoft07@gmail.com">privacy@safwatahmed.com</a><br>
+           Website: <a href="https://safwasoft07.github.io/safwatahmed/" target="_blank" rel="noopener">https://safwatahmed.com</a></p>
+      </div>
     </section>
 
     <div class="footer">
-      <p>© <span id="year"></span> Safwat Ahmed. كل الحقوق محفوظة.</p>
-      <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+      <p>© <span id="year"></span> Safwat Ahmed — جميع الحقوق محفوظة / All rights reserved.</p>
     </div>
   </main>
+
+  <script>
+    // Initialize current year
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    // Language toggle logic
+    const toAr = document.getElementById('toAr');
+    const toEn = document.getElementById('toEn');
+
+    function setLang(lang){
+      if(lang === 'ar'){
+        document.documentElement.lang = 'ar';
+        document.documentElement.dir = 'rtl';
+        toAr.setAttribute('aria-pressed','true');
+        toEn.setAttribute('aria-pressed','false');
+      }else{
+        document.documentElement.lang = 'en';
+        document.documentElement.dir = 'ltr';
+        toAr.setAttribute('aria-pressed','false');
+        toEn.setAttribute('aria-pressed','true');
+      }
+    }
+
+    toAr.addEventListener('click',()=>setLang('ar'));
+    toEn.addEventListener('click',()=>setLang('en'));
+  </script>
 </body>
 </html>
